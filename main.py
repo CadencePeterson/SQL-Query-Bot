@@ -11,14 +11,17 @@ def main():
             
     userIn = ""
     print(start)
-    schema = load_schema("wp.db")
+    schema = load_schema("localhost", "root", "CpSql808970!!", "sakila")
     
     while userIn.upper() != "QUIT":
         userIn = input(":> ")
         
-        tokens = parse_input(userIn)
+        if userIn.upper() == "QUIT":
+            break
         
-        intent = extract_intent(tokens)
+        docOut = parse_input(userIn)
+        
+        intent = extract_intent(docOut)
         
         checkedIntent = check_ambiguity(intent, schema)
         
