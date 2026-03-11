@@ -15,6 +15,15 @@ If ambiguous, it asks the user a clarifying question. It then waits for the user
 ## Generate SQL: 
 Once the request is clear, it generates the SQL query.
 
+# Personal Note
+Unfortunately, due to my school schedule, work schedule, and two sicknesses over the past 14 days I was unable to complete this project.
+I will continue to work on it until either I hear back from the company, or I am satisfied with the work.
+
+The current functionality requires the user to have MySQL installed on their computer, with the sakila database fully created and built. I
+will be including these files soon for personal testing. 
+
+I am grateful for the opportunity, I hope I may continue in the future with Solugenix.
+
 # Copyright Information
 Copyright (c) 2026 <Cadence Peterson>. All rights reserved.
 No license is granted to view, use, copy, distribute, or modify this code. Permission
